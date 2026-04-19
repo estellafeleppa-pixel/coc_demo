@@ -1,0 +1,144 @@
+{
+  "runId": "run_c9cc5eff73d5b682",
+  "createdAt": 1776408079632,
+  "updatedAt": 1776408187020,
+  "scenarioId": "amom",
+  "currentSceneId": "S2_BRIEFING",
+  "discoveredClues": [
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "sheet": {
+    "name": "调查员",
+    "skills": {
+      "spotHidden": 55,
+      "libraryUse": 60,
+      "psychology": 45,
+      "persuade": 40,
+      "fastTalk": 35,
+      "listen": 50,
+      "navigate": 40,
+      "survival": 30,
+      "occult": 25
+    },
+    "hp": 10,
+    "hpMax": 10,
+    "san": 55,
+    "sanMax": 99
+  },
+  "summary": "你即将踏上一次被删节的远征。",
+  "log": [
+    {
+      "id": "evt_98343b7baa321ee9",
+      "ts": 1776408079632,
+      "role": "system",
+      "text": "新存档已创建。"
+    },
+    {
+      "id": "evt_c227a76909f8c2d4",
+      "ts": 1776408079633,
+      "role": "gm",
+      "text": "灯光在尘埃里呈现出缓慢的雪。档案室的空气带着纸张和胶水的味道，仿佛每一次呼吸都在吞咽旧时代。你被一份被“删节”的南极报告吸引——那些被抹去的段落，像被刮掉的皮肤，留下发白的底色。",
+      "meta": {
+        "keyMoment": "scene_enter"
+      }
+    },
+    {
+      "id": "evt_a1e959c59e62de45",
+      "ts": 1776408088083,
+      "role": "player",
+      "text": "地质报告"
+    },
+    {
+      "id": "evt_df3da2255d4165e2",
+      "ts": 1776408088084,
+      "role": "gm",
+      "text": "【米斯卡托尼克大学 · 档案室】\n你得到了一条线索：**删节处的注记**。\n你在删节报告的空白处发现铅笔压痕。用侧光照射后，几行几乎不可见的字浮现：\n“不要相信‘空白’。它是被刮掉的皮肤。”\n落款是一位你熟悉的校友，字迹颤抖。",
+      "meta": {
+        "revealedClueId": "C1",
+        "keyMoment": {
+          "type": "none"
+        }
+      }
+    },
+    {
+      "id": "evt_71a4117d4e178396",
+      "ts": 1776408096778,
+      "role": "player",
+      "text": "地质报告"
+    },
+    {
+      "id": "evt_4220832b0d63b722",
+      "ts": 1776408096779,
+      "role": "gm",
+      "text": "【米斯卡托尼克大学 · 档案室】\n你得到了一条线索：**模糊坐标与山脉轮廓**。\n旧报夹页里有一张折得发脆的航线草图。坐标被墨水涂抹过，但山脉轮廓仍清晰：一段锯齿般的黑线，旁边写着“像齿——但更像门”。",
+      "meta": {
+        "dice": {
+          "d100": 10,
+          "target": 60,
+          "difficulty": "easy",
+          "success": true,
+          "degree": "extreme"
+        },
+        "revealedClueId": "C2",
+        "keyMoment": {
+          "type": "none"
+        }
+      }
+    },
+    {
+      "id": "evt_e178d1712f60fbcf",
+      "ts": 1776408175252,
+      "role": "player",
+      "text": "旧报剪辑"
+    },
+    {
+      "id": "evt_370616b049bd383f",
+      "ts": 1776408175253,
+      "role": "gm",
+      "text": "【米斯卡托尼克大学 · 档案室】\n你得到了一条线索：**不合常理的图样**。\n一份边角烧焦的拓印纸上有重复的图样：五角放射、弯曲的节段、像海百合又像齿轮。你越看越觉得它并非装饰，而是某种符号系统的“字母”。",
+      "meta": {
+        "revealedClueId": "C3",
+        "keyMoment": {
+          "type": "none"
+        }
+      }
+    },
+    {
+      "id": "evt_1a2f07be5518823f",
+      "ts": 1776408180349,
+      "role": "player",
+      "text": "删节的远征报告"
+    },
+    {
+      "id": "evt_e6585dee7bed9a11",
+      "ts": 1776408180350,
+      "role": "gm",
+      "text": "【米斯卡托尼克大学 · 档案室】\n你继续推进自己的判断。此地的规则与你习惯的世界略有偏差。\n\n（提示）你似乎可以考虑：前往下一步「远征筹备会 · 赞助人会谈」。",
+      "meta": {
+        "keyMoment": {
+          "type": "none"
+        }
+      }
+    },
+    {
+      "id": "evt_2b8a3f429cebd04a",
+      "ts": 1776408187020,
+      "role": "player",
+      "text": "前往下一处"
+    },
+    {
+      "id": "evt_e60a8442750e61c3",
+      "ts": 1776408187021,
+      "role": "gm",
+      "text": "【远征筹备会 · 赞助人会谈】\n你做出决定，继续前进。\n\n会议室里有人刻意把窗帘拉得更紧，仿佛南极的风会从城市的玻璃缝里钻进来。领队谈论补给、航线、科学意义；赞助人则只关心“成果”和“保密”。你注意到几句闪烁其词，像避开锋利的词汇。",
+      "meta": {
+        "transitionedTo": "S2_BRIEFING",
+        "keyMoment": {
+          "type": "none"
+        }
+      }
+    }
+  ]
+}
