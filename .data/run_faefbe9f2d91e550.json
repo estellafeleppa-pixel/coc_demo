@@ -1,0 +1,64 @@
+{
+  "runId": "run_faefbe9f2d91e550",
+  "createdAt": 1776585380638,
+  "updatedAt": 1776585383526,
+  "scenarioId": "amom",
+  "currentSceneId": "S1_ARCHIVES",
+  "discoveredClues": [
+    "C1"
+  ],
+  "sheet": {
+    "name": "调查员",
+    "skills": {
+      "spotHidden": 55,
+      "libraryUse": 60,
+      "psychology": 45,
+      "persuade": 40,
+      "fastTalk": 35,
+      "listen": 50,
+      "navigate": 40,
+      "survival": 30,
+      "occult": 25
+    },
+    "hp": 10,
+    "hpMax": 10,
+    "san": 55,
+    "sanMax": 99
+  },
+  "summary": "你即将踏上一次被删节的远征。",
+  "log": [
+    {
+      "id": "evt_287a4454edbd8b79",
+      "ts": 1776585380638,
+      "role": "system",
+      "text": "新存档已创建。"
+    },
+    {
+      "id": "evt_66788391bc150573",
+      "ts": 1776585380639,
+      "role": "gm",
+      "text": "灯光在尘埃里呈现出缓慢的雪。档案室的空气带着纸张和胶水的味道，仿佛每一次呼吸都在吞咽旧时代。你被一份被“删节”的南极报告吸引——那些被抹去的段落，像被刮掉的皮肤，留下发白的底色。",
+      "meta": {
+        "keyMoment": "scene_enter"
+      }
+    },
+    {
+      "id": "evt_86760fee4a9f1a66",
+      "ts": 1776585383526,
+      "role": "player",
+      "text": "地质报告"
+    },
+    {
+      "id": "evt_563dd11fda826b47",
+      "ts": 1776585383527,
+      "role": "gm",
+      "text": "【米斯卡托尼克大学 · 档案室】\n你得到了一条线索：**删节处的注记**。\n你在删节报告的空白处发现铅笔压痕。用侧光照射后，几行几乎不可见的字浮现：\n“不要相信‘空白’。它是被刮掉的皮肤。”\n落款是一位你熟悉的校友，字迹颤抖。",
+      "meta": {
+        "revealedClueId": "C1",
+        "keyMoment": {
+          "type": "none"
+        }
+      }
+    }
+  ]
+}

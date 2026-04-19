@@ -1,4 +1,3 @@
-import crypto from "node:crypto";
 import type {
   CheckDifficulty,
   ClueDef,
@@ -15,7 +14,10 @@ function now() {
 }
 
 function id(prefix: string) {
-  return `${prefix}_${crypto.randomBytes(8).toString("hex")}`;
+  const bytes = new Uint8Array(8);
+  globalThis.crypto.getRandomValues(bytes);
+  const hex = Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+  return `${prefix}_${hex}`;
 }
 
 export function createNewRun(): RunState {
